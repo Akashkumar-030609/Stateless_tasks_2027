@@ -1,4 +1,4 @@
-# TeamStateLess_Tasks_2027
+# StateLess_Tasks_2027
 
 Welcome to **Team StateLess – Web Development Team, NIT Patna!**
 
