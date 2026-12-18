@@ -66,7 +66,44 @@ git checkout -b weather-app
 - Keep your code clean, readable, and properly structured.
 - Test your project before submitting it.
 
-Make sure you follow the folder structure and naming conventions specified for the task.
+### Important: Submission Folder Structure
+
+**Every student must create a separate folder inside the respective task directory using their GitHub username.**
+
+Follow this folder structure strictly:
+
+```text
+StateLess_Tasks_2027/
+│
+├── Task1/
+│   ├── username1/
+│   │   ├── index.html
+│   │   ├── style.css
+│   │   └── script.js
+│   │
+│   ├── username2/
+│   │   ├── index.html
+│   │   ├── style.css
+│   │   └── script.js
+│
+├── Task2/
+│   ├── username1/
+│   │   ├── index.html
+│   │   └── style.css
+│   │
+│   └── username2/
+│       └── ...
+```
+
+**Submission Rules:**
+
+- Create a folder with your GitHub username inside the assigned task directory.
+- Upload all your project files inside your respective folder.
+- Do not upload files directly into the `Task1`, `Task2`, or other task root directories.
+- Each Pull Request must contain only your own submission folder.
+- Do not modify, delete, or overwrite another contributor's files.
+
+**Example:** If your GitHub username is `john123` and you are submitting Task 1, your project files must be inside `Task1/john123/`.
 
 ## 5. Commit Your Changes
 
@@ -116,6 +153,7 @@ Your submission will be reviewed by the team. Make the required changes if any f
 
 - Complete the tasks independently and understand the code you write.
 - Maintain a clean and organized folder structure.
+- Follow the mandatory username-based submission folder structure.
 - Write readable and properly formatted code.
 - Do not copy another member's implementation.
 - Test your project before submitting a Pull Request.
