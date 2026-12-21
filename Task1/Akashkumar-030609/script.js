@@ -522,20 +522,45 @@ document.getElementById("location-btn")
 
     navigator.geolocation.getCurrentPosition(
 
-        function(position) {
+        // Runs when the user allows location
+        async function(position) {
 
             const latitude = position.coords.latitude;
             const longitude = position.coords.longitude;
 
-            getWeather(
-                latitude,
-                longitude,
-                "Your Location",
-                ""
-            );
+            // Default values, used if the name lookup fails
+            let city = "Your Location";
+            let country = "";
+
+            try {
+
+                // Turn coordinates into a city and country name
+                const response = await fetch(
+                    `https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${latitude}&longitude=${longitude}&localityLanguage=en`
+                );
+
+                if (response.ok) {
+
+                    const place = await response.json();
+
+                    city = place.city || place.locality || city;
+                    country = place.countryName || "";
+
+                }
+
+            }
+
+            catch (error) {
+
+                console.log("Could not find the city name.");
+
+            }
+
+            getWeather(latitude, longitude, city, country);
 
         },
 
+        // Runs when the location cannot be read
         function() {
 
             hideLoading();
@@ -547,7 +572,6 @@ document.getElementById("location-btn")
     );
 
 });
-
 
 // =================================
 // 15. Dark mode
