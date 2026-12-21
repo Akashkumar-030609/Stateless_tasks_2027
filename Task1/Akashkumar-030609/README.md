@@ -86,4 +86,5 @@ Made with ☁️ and JavaScript.
 
 <img width="1891" height="996" alt="image" src="https://github.com/user-attachments/assets/175cbb4d-7ec7-4b94-b998-543d0fe43af3" />
 
+<img width="1883" height="998" alt="image" src="https://github.com/user-attachments/assets/09f8c5d8-18d2-4e90-8a55-fee49b6aeb31" />
 
