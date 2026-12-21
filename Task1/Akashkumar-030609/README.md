@@ -80,3 +80,10 @@ Akashkumar-030609/
 Made with ☁️ and JavaScript.
 
 </div>
+<img width="1918" height="1004" alt="image" src="https://github.com/user-attachments/assets/35a379ad-0a49-49b1-a9da-15e3457b2f35" />
+
+<img width="1891" height="996" alt="image" src="https://github.com/user-attachments/assets/1995eaa9-8665-41ba-b929-70e0caf6aed1" />
+
+<img width="1891" height="996" alt="image" src="https://github.com/user-attachments/assets/175cbb4d-7ec7-4b94-b998-543d0fe43af3" />
+
+
